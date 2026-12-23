@@ -8,7 +8,7 @@ I'm a Computer Science and Business Systems student at Rajagiri School of Engine
 
 <a href="https://edwin-aby.github.io/TREX-GAME/"><img src="assets/trex.webp" width="100%" alt="Gameplay of T-Rex Runner: a blocky green dinosaur runs through a desert, a neon canyon and a blossom valley, then turns giant and breathes fire."></a>
 
-**[T-Rex Runner](https://edwin-aby.github.io/TREX-GAME/)** is Chrome's offline dinosaur game rebuilt in 3D: five worlds, missions, a wardrobe, and a giant fire-breathing mode. It runs in the browser on phones and computers, and works offline. [Play it](https://edwin-aby.github.io/TREX-GAME/) or [read the code](https://github.com/Edwin-Aby/TREX-GAME).
+**[T-Rex Runner](https://edwin-aby.github.io/TREX-GAME/)** is Chrome's offline dinosaur game rebuilt in 3D: seven worlds, a boss fight, missions, and a giant fire-breathing mode. It runs in the browser on phones and computers, and works offline. [Play it](https://edwin-aby.github.io/TREX-GAME/), [get the Android app](https://github.com/Edwin-Aby/TREX-GAME/releases/latest) or [read the code](https://github.com/Edwin-Aby/TREX-GAME).
 
 ## Selected projects
 
