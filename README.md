@@ -4,7 +4,7 @@ I'm a Computer Science and Business Systems student at Rajagiri School of Engine
 
 **[LinkedIn](https://www.linkedin.com/in/edwinaby26)** &nbsp;·&nbsp; **[Email](mailto:edwinaby.media@gmail.com)**
 
-🏆 **6th of 14 finalist teams at Forge-a-thon, Techfest, IIT Bombay (December 2026).** More than 1,000 people took part across all rounds. Our team built an agent for chit fund settlement; the [Chit Settle Agent](https://github.com/Edwin-Aby/chit-settle-agent) below is my own version.
+🏆 **6th of 14 finalist teams at Forge-a-thon, Techfest, IIT Bombay (December 2026).** More than 1,000 people took part across all rounds. With John Titus and Kevin Mathew, as Team Hooligans, I built the [Chit Settle Agent](https://github.com/Edwin-Aby/chit-settle-agent) below.
 
 ## Play something I made
 
@@ -31,10 +31,10 @@ Money for people who find numbers hard. It turns prices into familiar things lik
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Edwin-Aby/chit-settle-agent"><img src="assets/chit.jpg" width="100%" alt="A sample settlement: each amount is listed with the file and row it came from."></a>
+<a href="https://github.com/Edwin-Aby/chit-settle-agent"><img src="assets/chit.jpg" width="100%" alt="The Settlement Desk: a chat with the agent beside the winner, every figure with its source row, and the checks that passed."></a>
 <h3><a href="https://github.com/Edwin-Aby/chit-settle-agent">Chit Settle Agent</a></h3>
-An AI agent that settles a chit fund's monthly auction. Plain code does the arithmetic, a second agent checks it, and a person approves the payout.
-<br><br><sub>Node.js, TrueForge, MCP &nbsp;·&nbsp; <a href="https://github.com/Edwin-Aby/chit-settle-agent#how-it-works">See how it works</a></sub>
+Our finalist project: an AI agent that settles a chit fund's monthly auction. Plain code does the arithmetic, a second agent checks it, and a person approves the payout.
+<br><br><sub>Node.js, TrueForge, MCP &nbsp;·&nbsp; <a href="https://github.com/Edwin-Aby/chit-settle-agent#how-it-works-on-trueforge">See how it works</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Edwin-Aby/nebula-hub"><img src="assets/nebula.jpg" width="100%" alt="The four Nebula Hub backgrounds: Nebula, Sunset, Ocean and Matrix."></a>
