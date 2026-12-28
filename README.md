@@ -17,6 +17,20 @@ I'm a Computer Science and Business Systems student at Rajagiri School of Engine
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://headless-kajtrykicim-infoalfabcreations-1412.wix-site-host.com"><img src="assets/alfab.jpg" width="100%" alt="The Alfab Creations page: a 3D tower half built, with steelwork above and a finished facade below."></a>
+<h3><a href="https://github.com/Edwin-Aby/alfab-website-redesign">Alfab</a></h3>
+The redesigned website of a construction and cladding group in Kochi. A tower builds itself as you scroll, and visitors can try eight materials on a 3D building.
+<br><br><sub>HTML, CSS, JavaScript, Python &nbsp;·&nbsp; <a href="https://headless-kajtrykicim-infoalfabcreations-1412.wix-site-host.com">Visit the site</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Edwin-Aby/valai"><img src="assets/valai.jpg" width="100%" alt="The VALAI overview: 50 complaints, 23 linked scam sites, 3 operators, and 6 notices needed instead of 23."></a>
+<h3><a href="https://github.com/Edwin-Aby/valai">VALAI</a></h3>
+Links scam websites to the people behind them, and plans the fewest notices that would stop them all. A prototype for the TN Police Hackathon 2026, shown on made-up demo data.
+<br><br><sub>Python, FastAPI, SQLite, Playwright &nbsp;·&nbsp; <a href="https://github.com/Edwin-Aby/valai#how-it-works">See how it works</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/Edwin-Aby/DayFlow"><img src="assets/dayflow.jpg" width="100%" alt="Three DayFlow screens: the day view in light and dark, and the focus timer."></a>
 <h3><a href="https://github.com/Edwin-Aby/DayFlow">DayFlow</a></h3>
 An Android planner. Type <em>"Gym tomorrow 6pm 45m"</em> and it lands on your day. Includes a focus timer, habit streaks and a home screen widget.
